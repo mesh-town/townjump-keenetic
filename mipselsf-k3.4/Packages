@@ -1,0 +1,12 @@
+Package: townjump
+Version: 0.1.48-r1
+Section: net
+Architecture: mipsel-3.4
+Maintainer: Mesh Town <340663027+mesh-town@users.noreply.github.com>
+License: AGPL-3.0-only
+URL: https://github.com/mesh-town/townjump
+Installed-Size: 6895108
+Filename: townjump_0.1.48-r1_mipsel-3.4.ipk
+Size: 3010585
+SHA256sum: c503702f52f8ec850ca8fd1c8d75a0709a6585c7e46447f0a8f85acee4806969
+Description: Single-binary Rust port of Holesail: share a local port over a peer-to-peer tunnel, reach it anywhere with one key. No server of your own.
